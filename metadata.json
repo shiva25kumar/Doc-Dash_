@@ -1,0 +1,6 @@
+{
+  "name": "DocDash – QueueZero Clinic",
+  "description": "Multi-clinic outpatient appointment booking, EWMA live virtual queue tracking, SMS arrival alerts, and protected doctor consultation control console.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
